@@ -1,0 +1,2 @@
+# 仅使用 Python 标准库（urllib / hashlib / json / gzip），无需第三方依赖。
+# 如需自行安装 requests 也可以，脚本未使用。

@@ -1,0 +1,12 @@
+# 凭据
+pgsh_token.txt
+*.token
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# 本地输出
+*_out.txt
+_out/
